@@ -1,0 +1,16 @@
+{
+    "files.associations": {
+        "*.c": "c",
+        "\"*.c\": \"c\"": "",
+        "iostream": "cpp",
+        "ostream": "cpp",
+        "cmath": "cpp",
+        "deque": "cpp",
+        "string": "cpp",
+        "vector": "cpp",
+        "system_error": "cpp",
+        "array": "cpp"
+    },
+    "C_Cpp.errorSquiggles": "disabled",
+    "C_Cpp.dimInactiveRegions": true
+}
